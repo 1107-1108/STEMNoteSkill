@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Local test outputs (kept on disk, untracked)
+test/
+
+# Temp downloads
+.tmp-downloads/

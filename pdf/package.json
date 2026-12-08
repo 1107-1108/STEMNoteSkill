@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "katex": "^0.19.1",
+    "puppeteer-core": "^26.0.0"
+  }
+}
